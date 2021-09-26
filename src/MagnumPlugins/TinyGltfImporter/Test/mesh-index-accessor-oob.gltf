@@ -4,7 +4,7 @@
     },
     "meshes": [
         {
-            "name": "different vertex count for each accessor",
+            "name": "mesh index accessor out of bounds",
             "primitives": [
                 {
                     "attributes": {},
