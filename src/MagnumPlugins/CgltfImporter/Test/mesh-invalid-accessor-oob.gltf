@@ -7,9 +7,8 @@
             "name": "accessor index out of bounds",
             "primitives": [
                 {
-                    "note": "for indices tinygltf handles this, for attributes not. HEH. Using TEXCOORD so the initial check for texture coordinate types is verified for bounds checks also.",
                     "attributes": {
-                        "TEXCOORD_0": 2
+                        "NORMAL": 2
                     }
                 }
             ]
