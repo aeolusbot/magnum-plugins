@@ -240,7 +240,7 @@
             ]
         },
         {
-            "name": "normalized double",
+            "name": "normalized int",
             "primitives": [
                 {
                     "attributes": {
@@ -255,6 +255,26 @@
                 {
                     "attributes": {
                         "_THING": 13
+                    }
+                }
+            ]
+        },
+        {
+            "name": "unknown type",
+            "primitives": [
+                {
+                    "attributes": {
+                        "_THING": 22
+                    }
+                }
+            ]
+        },
+        {
+            "name": "unknown component type",
+            "primitives": [
+                {
+                    "attributes": {
+                        "_THING": 23
                     }
                 }
             ]
@@ -319,12 +339,41 @@
             ]
         },
         {
-            "name": "normalized int",
+            "name": "buffer index out of bounds",
             "primitives": [
                 {
                     "attributes": {
-                        "_THING": 20
+                        "POSITION": 20
                     }
+                }
+            ]
+        },
+        {
+            "name": "buffer view index out of bounds",
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 21
+                    }
+                }
+            ]
+        },
+        {
+            "name": "accessor index out of bounds",
+            "primitives": [
+                {
+                    "attributes": {
+                        "NORMAL": 24
+                    }
+                }
+            ]
+        },
+        {
+            "name": "mesh index accessor out of bounds",
+            "primitives": [
+                {
+                    "attributes": {},
+                    "indices": 24
                 }
             ]
         }
@@ -419,7 +468,7 @@
         {
             "name": "12",
             "bufferView": 0,
-            "componentType": 5130,
+            "componentType": 5125,
             "normalized": true,
             "count": 1,
             "type": "SCALAR"
@@ -485,10 +534,30 @@
         },
         {
             "name": "20",
+            "bufferView": 4,
+            "componentType": 5126,
+            "count": 3,
+            "type": "VEC3"
+        },
+        {
+            "name": "21",
+            "bufferView": 5,
+            "componentType": 5126,
+            "count": 9,
+            "type": "VEC3"
+        },
+        {
+            "name": "22",
             "bufferView": 0,
-            "componentType": 5125,
-            "normalized": true,
-            "count": 1,
+            "componentType": 5126,
+            "count": 0,
+            "type": "EEE"
+        },
+        {
+            "name": "23",
+            "bufferView": 0,
+            "componentType": 9999,
+            "count": 0,
             "type": "SCALAR"
         }
     ],
@@ -506,23 +575,30 @@
         },
         {
             "buffer": 1,
-            "byteOffset": 124,
+            "byteOffset": 0,
             "byteLength": 24
         },
         {
             "buffer": 1,
-            "byteOffset": 124,
+            "byteOffset": 20,
             "byteLength": 40
+        },
+        {
+            "buffer": 2,
+            "byteLength": 36,
+            "byteStride": 12
         }
     ],
     "buffers": [
         {
             "byteLength": 68,
-            "uri": "mesh-invalid.bin"
+            "comment": "base64.b64encode(bytes(68))",
+            "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
         },
         {
-            "byteLength": 160,
-            "uri": "mesh.bin"
+            "byteLength": 59,
+            "comment": "base64.b64encode(bytes(59))",
+            "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
         }
     ]
 }
