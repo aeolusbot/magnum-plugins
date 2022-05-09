@@ -9,8 +9,10 @@
     "skins": [
         {
             "name": "no joints",
-            "joints": [],
-            "comment": "see also skin-no-joints.gltf"
+            "joints": []
+        },
+        {
+            "name": "no joints property"
         },
         {
             "name": "joint out of bounds",
@@ -83,7 +85,8 @@
     "buffers": [
         {
             "byteLength": 192,
-            "uri": "skin.bin"
+            "comment": "base64.b64encode(bytes(192))",
+            "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
         }
     ]
 }
