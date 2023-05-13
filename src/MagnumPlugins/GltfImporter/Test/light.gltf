@@ -30,6 +30,14 @@
           "spot": {}
         },
         {
+          "name": "Spot with 90° outer angle",
+          "note": "What Python json.dumps(math.pi*0.5) prints",
+          "type": "spot",
+          "spot": {
+            "outerConeAngle": 1.5707963267948966
+          }
+        },
+        {
           "name": "Sun",
           "type": "directional",
           "color": [
