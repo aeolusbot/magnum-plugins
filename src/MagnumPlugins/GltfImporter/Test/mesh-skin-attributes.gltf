@@ -26,14 +26,29 @@
     {
       "bufferView": 0,
       "byteOffset": 24,
-      "componentType": 5126,
+      "componentType": 5125,
       "count": 3,
       "type": "VEC4"
     },
     {
       "bufferView": 0,
       "byteOffset": 40,
+      "componentType": 5126,
+      "count": 3,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 56,
       "componentType": 5123,
+      "normalized": true,
+      "count": 3,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 64,
+      "componentType": 5121,
       "normalized": true,
       "count": 3,
       "type": "VEC4"
@@ -42,13 +57,13 @@
   "bufferViews": [
     {
       "buffer": 0,
-      "byteLength": 144,
-      "byteStride": 48
+      "byteLength": 204,
+      "byteStride": 68
     }
   ],
   "buffers": [
     {
-      "byteLength": 144,
+      "byteLength": 204,
       "uri": "mesh-skin-attributes.bin"
     }
   ],
@@ -59,8 +74,10 @@
           "attributes": {
             "JOINTS_0": 1,
             "JOINTS_1": 2,
-            "WEIGHTS_0": 3,
-            "WEIGHTS_1": 4,
+            "JOINTS_2": 3,
+            "WEIGHTS_0": 4,
+            "WEIGHTS_1": 5,
+            "WEIGHTS_2": 6,
             "POSITION": 0
           }
         }
