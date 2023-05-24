@@ -22,7 +22,9 @@
       "bufferView": 0,
       "componentType": 5126,
       "count": 3,
-      "type": "VEC3"
+      "type": "VEC3",
+      "min": [1, 2, 3],
+      "max": [7, 8, 9]
     }
   ],
   "meshes": [
