@@ -124,9 +124,9 @@ Containers::Optional<ImageData2D> LunaSvgImporter::doImage2D(UnsignedInt, Unsign
     _state->document->render(bitmap, matrix);
 
     /* LunaSVG produces a premultiplied BGRA output, unfortunately (and same as
-       with ResvgImporter) it doesn't correctly premultiply in sRGB. It
-       provides an option to convert that to the usual unpremultiplied RGBA at
-       least, which is nice. */
+       with ResvgImporter or PlutoSvgImporter) it doesn't correctly premultiply
+       in sRGB. It provides an option to convert that to the usual
+       unpremultiplied RGBA at least, which is nice. */
     if(alphaMode == ""_s)
         /** @todo maybe our own batch algorithm in Math/ColorBatch.h would be
             faster once it exists */

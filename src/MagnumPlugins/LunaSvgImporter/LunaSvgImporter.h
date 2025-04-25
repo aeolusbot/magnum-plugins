@@ -61,7 +61,9 @@ namespace Magnum { namespace Trade {
 @m_keywords{SvgImporter}
 
 Rasterizes Scalable Vector Graphics (`*.svg`) using the
-[LunaSVG](https://github.com/sammycage/lunasvg) library.
+[LunaSVG](https://github.com/sammycage/lunasvg) library. See also the
+@ref PlutoSvgImporter which is an alternative that claims to be specifically
+designed for parsing and rendering SVG documents embedded in OpenType fonts.
 
 This plugin provides the `SvgImporter` plugin.
 
@@ -124,12 +126,12 @@ default corresponds to what's specified in @cb{.cml} <svg viewBox="..."> @ce.
 Use the @cb{.ini} dpi @ce @ref Trade-LunaSvgImporter-configuration "configuration option"
 to rasterize at a different size.
 
-The library doesn't provide any error status or message in case an import
-fails, so the plugin will always print a generic error. Compared to
-@ref ResvgImporter, @cb{.xml} <image> @ce elements are supported only if the
-image file is embedded. External references are silently ignored without any
-error or warning. SVGZ files are not supported, use the @ref ResvgImporter
-plugin instead.
+Like @ref PlutoSvgImporter, the LunaSVG library doesn't provide any error
+status or message in case an import fails, so the plugin will always print a
+generic error. Compared to @ref ResvgImporter, @cb{.xml} <image> @ce elements
+are supported only if the image file is embedded. External references are
+silently ignored without any error or warning. SVGZ files are not supported,
+use the @ref ResvgImporter plugin instead.
 
 @section Trade-LunaSvgImporter-configuration Plugin-specific configuration
 
